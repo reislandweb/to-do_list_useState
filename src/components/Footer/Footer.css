@@ -1,0 +1,49 @@
+.footer-neon {
+  position: relative;
+  width: 100%;
+  padding: 1rem 1rem;
+  background: linear-gradient(180deg, #090d16 0%, #05070c 100%);
+  color: #e0f7fa;
+  text-align: center;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  box-sizing: border-box;
+  overflow: hidden;
+
+  /* Borde superior luminoso */
+  border-top: 2px solid #00f3ff;
+  box-shadow: 0 -4px 20px rgba(0, 243, 255, 0.25);
+
+  /* Resplandor del texto */
+  text-shadow:
+    0 0 6px rgba(0, 243, 255, 0.8),
+    0 0 16px rgba(0, 243, 255, 0.5),
+    0 0 30px rgba(188, 19, 254, 0.4);
+
+  transition: all 0.3s ease;
+}
+
+/* Línea secundaria con degradado neón debajo del borde */
+.footer-neon::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #00f3ff, #bc13fe, #00f3ff, transparent);
+}
+
+/* Efecto interactivo al pasar el cursor */
+.footer-neon:hover {
+  color: #ffffff;
+  border-top-color: #bc13fe;
+  box-shadow: 0 -6px 28px rgba(188, 19, 254, 0.45);
+  text-shadow:
+    0 0 8px rgba(188, 19, 254, 0.9),
+    0 0 20px rgba(0, 243, 255, 0.7),
+    0 0 35px rgba(188, 19, 254, 0.6);
+}

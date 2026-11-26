@@ -1,0 +1,23 @@
+.main-container {
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  background-color: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
+.main-content {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Ajuste para que TodoForm no duplique márgenes dentro de Main */
+.main-content .todo-form-container {
+  margin: 0;
+  max-width: 100%;
+}
